@@ -1,0 +1,20 @@
+# Ignore everything by default
+/*
+
+# But include these specific folders and files
+!/src
+!/assets
+!/App.js
+!/app.json
+!/eas.json
+!/package.json
+!/copy_assets.js
+!/index.js
+
+# Still exclude these explicitly just in case
+node_modules/
+.expo/
+dist/
+web-build/
+/android
+/ios
